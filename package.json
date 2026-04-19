@@ -1,0 +1,21 @@
+{
+  "name": "astrolgyapp",
+  "version": "1.0.0",
+  "description": "Arcana Studio - Occult Science & Esoteric Arts",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx serve .",
+    "build": "echo 'Static HTML site - no build needed'",
+    "lint": "echo 'No linter configured for static HTML'"
+  },
+  "keywords": [
+    "astrology",
+    "occult",
+    "esoteric"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@vercel/analytics": "^1.1.1"
+  }
+}
